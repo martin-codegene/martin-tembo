@@ -26,14 +26,14 @@ export interface PortfolioProject {
 
 export const PROJECTS: PortfolioProject[] = [
     {
-        slug: 'tutorly-af-academy',
+        slug: 'otolith-academy',
         num: '01',
         cat: 'EdTech Platform',
-        title: 'Tutorly-AF Academy',
+        title: 'Otolith Academy',
         status: 'Live',
         desc: 'Full learning platform for multi-country curricula, launching in Zambia. Expo mobile app for students, a Tauri desktop studio for tutors, a GraphQL backend, and a Rust media pipeline — with live classes on self-hosted LiveKit, an AI tutor with voice and RAG, end-to-end encrypted chat, and a non-destructive video editor.',
         overview: [
-            'Tutorly connects students with tutors through courses, live classrooms, 1:1 voice and video calls, an AI tutor, quizzes, study plans, Shorts, podcasts, scientific articles, and communities. It is built for multi-country curricula (country → education system → grade level → institution), with Zambia as the launch market and purchasing-power pricing.',
+            'Otolith connects students with tutors through courses, live classrooms, 1:1 voice and video calls, an AI tutor, quizzes, study plans, Shorts, podcasts, scientific articles, and communities. It is built for multi-country curricula (country → education system → grade level → institution), with Zambia as the launch market and purchasing-power pricing.',
             'I designed and built the whole system: an Expo app for students on iOS, Android, and web; a Tauri desktop studio where tutors teach, record, and edit; a Bun + Hono server exposing GraphQL as its primary API; and a Rust worker that turns uploads into streamable, data-friendly media.',
             'Much of the engineering is shaped by the market — mobile data is expensive, devices are modest, many learners are minors, and many study above the official age for their grade — so the platform is built to be cheap to stream, safe by default, and welcoming rather than gatekeeping.',
         ],
@@ -137,8 +137,12 @@ export const PROJECTS: PortfolioProject[] = [
             { group: 'Infra', items: ['PostgreSQL', 'Redis', 'LiveKit', 'S3', 'Cloudflare R2', 'Fly.io'] },
         ],
         tags: ['React Native', 'Expo', 'Tauri', 'Next.js', 'Bun', 'HonoJS', 'GraphQL', 'Rust', 'FFmpeg', 'LiveKit', 'Gemini', 'pgvector', 'PostgreSQL', 'Redis'],
-        link: 'https://tutorly-af.academy',
-        linkText: 'tutorly-af.academy',
+        link: 'https://otolith.academy',
+        linkText: 'otolith.academy',
+        extraLinks: [
+            { link: 'https://testflight.apple.com/join/w4XFvcCK', linkText: 'App Store (TestFlight)' },
+            { link: '#', linkText: 'Google Play — coming soon' },
+        ],
     },
     {
         slug: 'shaftfitters',
@@ -189,8 +193,8 @@ export const PROJECTS: PortfolioProject[] = [
         link: 'https://app.shaftfitters.com',
         linkText: 'app.shaftfitters.com',
         extraLinks: [
-            { link: 'https://apps.apple.com/app/id6762939666', linkText: 'App Store (USA)' },
-            { link: '#', linkText: 'Google Play — coming soon' },
+            { link: 'https://apps.apple.com/app/id6762939666', linkText: 'App Store' },
+            { link: 'https://play.google.com/store/apps/details?id=com.shaftfittersapp', linkText: 'Google Play Store' },
         ],
     },
     {
@@ -399,34 +403,6 @@ export const PROJECTS: PortfolioProject[] = [
         tags: ['Next.js', 'OpenAI', 'Real Estate', 'Express.js', 'Mongoose', 'MongoDB'],
         link: 'https://homiee.com.au',
         linkText: 'homiee.com.au',
-    },
-    {
-        slug: 'pricepul',
-        num: '06',
-        cat: 'AI Platform',
-        title: 'PricePul',
-        status: 'Live',
-        desc: 'B2B pricing intelligence SaaS. Monitors competitor pricing pages 24/7 with AI-powered change detection and Slack/CRM alerts for sales teams.',
-        overview: [
-            'PricePul is a B2B pricing intelligence SaaS. It watches competitor pricing pages around the clock, uses AI to detect meaningful changes, and alerts sales teams in Slack and their CRM.',
-        ],
-        sections: [
-            {
-                title: 'Features',
-                items: [
-                    '24/7 monitoring of competitor pricing pages.',
-                    'AI-powered change detection that filters noise from real pricing changes.',
-                    'Slack and CRM alerts for sales teams.',
-                ],
-            },
-        ],
-        stack: [
-            { group: 'Frontend', items: ['Next.js', 'TailwindCSS'] },
-            { group: 'Backend', items: ['Hono', 'Prisma', 'PostgreSQL', 'Redis'] },
-        ],
-        tags: ['Next.js', 'AI', 'HonoJS', 'PrismaORM', 'PostgreSQL', 'TailwindCSS', 'Redis', 'SaaS', 'B2B'],
-        link: 'https://pricepul.com',
-        linkText: 'pricepul.com',
     },
     {
         slug: 'audienceace',
